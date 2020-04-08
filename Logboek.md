@@ -1,4 +1,4 @@
-# Maandag 6 april 2020
+# Maandag 6 april 
 - nodejs en express opgezet met de annotaties die ik zelf heb geschreven van het vorige vak: https://github.com/ManoukK/progressive-web-apps-1920/wiki/Het-opzetten-van-een-Nodejs-environment
 
 - Simpele chat app gemaakt dankzij deze tutorial: https://socket.io/get-started/chat/
@@ -7,3 +7,8 @@ Ik wilde de server en client side met elkaar verbinden door socket.io ook te kun
 
 Ik heb ik een simpele chat app: 
 ![Schermafbeelding 2020-04-07 om 11 29 10](https://user-images.githubusercontent.com/45541885/78653170-08370200-78c3-11ea-892f-072065b0beff.png)
+
+# Dinsdag 7 april 
+Vandaag heb ik mijn unieke feature toegepast. Mijn feature is dat als een een zin typt met daarin een werkwoord (die over een komt met een werkwoord uit mijn array) dat je dan een random ander werkwoord terug krijgt waardoor jouw bedoeling anders word gevormd. Stel jij typt ik ga even lopen dan krijg je bijvoorbeeld terug ik ga even gamen. De feature lukte al wel in de console en dankzij robin lukt het nu ook als je wat typt en dat verstuurd. Dat probleem wil ik nog graag oplossen. 
+
+In de les bespraken we met Guido ook al een aantal basis features die wil ik ook graag nog toepassen. 
